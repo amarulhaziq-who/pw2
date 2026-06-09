@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KARNIVAL POLYCC MEGA 2026</title>
+
+    <link rel="stylesheet" href="jquery.mobile-1.4.5.min.css" />
+    <script src="jquery-2.1.0.min.js"></script>
+    <script src="jquery.mobile-1.4.5.min.js"></script>
+  </head>
+  <body>
+    <div data-role="page" id="main-page">
+      <div data-role="header" data-position="fixed">
+        <h1>KARNIVAL POLYCC MEGA 2026</h1>
+        <div data-role="navbar">
+          <ul>
+            <li>
+              <a href="#" class="ui-btn-active ui-state-persist">REGISTER</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ui-content" role="main">
+        <h2>Registration Form</h2>
+
+        <form id="registrationForm">
+          <div class="ui-field-contain">
+            <label for="name">Name:</label>
+            <input
+              type="text"
+              name="name"
+              id="name"
+              placeholder="Enter your full name"
+              required
+            />
+          </div>
+
+          <div class="ui-field-contain">
+            <label for="age">Age: <span style="color: red">*</span></label>
+            <input
+              type="number"
+              name="age"
+              id="age"
+              placeholder="Please enter your age"
+              required
+            />
+          </div>
+
+          <div class="ui-field-contain">
+            <label for="birth date">Birth date:</label>
+            <input type="date" name="birth date" id="birth date" />
+          </div>
+
+          <div class="ui-field-contain">
+            <label for="sukan" class="select">Select Competition:</label>
+            <select name="sukan" id="sukan">
+              <option value="drone_competition">Drone Competition </option>
+              <option value="bola_sepak">AI Robotics Competition </option>
+              <option value="code_design_competition">Code Design Competition </option>
+              <option value="cooking_competition">Cooking Competition </option>
+              <option value="3d_ompetition">3D Sketch / 3D Art Competition </option>
+            </select>
+          </div>
+ 
+          <div class="ui-field-contain">
+            <fieldset data-role="controlgroup">
+              <legend>Gender:</legend>
+              <input
+                type="radio"
+                name="gender"
+                id="male"
+                value="male"
+                checked="checked"
+              />
+              <label for="male">Male</label>
+              <input
+                type="radio"
+                name="gender"
+                id="female"
+                value="female"
+              />
+              <label for="female">Female</label>
+            </fieldset>
+          </div>
+
+          <button
+            type="submit"
+            id="submit"
+            class="ui-btn ui-corner-all ui-shadow"
+          >
+            Submit
+          </button>
+        </form>
+      </div>
+
+      <div data-role="footer" data-position="fixed">
+        <h4>Komuniti Pembangun Website PTSS</h4>
+      </div>
+    </div>
+
+    <div data-role="page" data-dialog="true" id="popup-dialog">
+      <div data-role="header">
+        <h1>Registration Status</h1>
+      </div>
+      <div class="ui-content">
+        <p id="popup-message"></p>
+        <a href="#main-page" class="ui-btn ui-corner-all ui-shadow ui-btn-b">Close</a
+        >
+      </div>
+    </div>
+
+    <script src="validation.js"></script>
+  </body>
+</html>
